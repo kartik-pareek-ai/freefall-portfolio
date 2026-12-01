@@ -182,17 +182,17 @@
   const WORLD = {
     fall: {
       back: [
-        ['Freefall', 'xl ghost'], ['trust the drop', 'serif'], ['Art direction', 'tag'], ['Let go', 'xl'],
-        ['the floor is a rumour', 'serif molten'], ['Gravity', 'l ghost molten'], ['Brand identity', 'tag'],
-        ['No net', 'xl molten'], ['deadline: yesterday', 'serif'], ['Motion design', 'tag'], ['Light', 'l ghost'],
+        ['Freefall', 'xl ghost'], ['trust the drop', 'serif'], ['Machine learning', 'tag'], ['Let go', 'xl'],
+        ['the floor is a rumour', 'serif molten'], ['Gravity', 'l ghost molten'], ['LLM systems', 'tag'],
+        ['No net', 'xl molten'], ['deadline: yesterday', 'serif'], ['Creative code', 'tag'], ['Light', 'l ghost'],
       ],
       front: [['Fall', 'xxl ghost'], ['Deeper', 'xxl ghost']],
     },
     crowd: {
       back: [
-        ['make the logo bigger', 'serif ash'], ['Noise', 'xl ghost ash'], ['can it pop more?', 'serif ash'],
-        ['like theirs, but cheaper', 'serif ash'], ['Same', 'l ash'], ["we've always done it this way", 'serif ash'], ['safe', 'm ash'],
-        ['by friday?', 'serif ash'], ['Echo', 'l ghost ash'], ['does it have to be weird?', 'serif ash'], ['more blue', 'm ash'],
+        ['make it more accurate', 'serif ash'], ['Noise', 'xl ghost ash'], ['can it hallucinate?', 'serif ash'],
+        ['just fine-tune it', 'serif ash'], ['Baseline', 'l ash'], ["we've always used sklearn", 'serif ash'], ['safe', 'm ash'],
+        ['by friday?', 'serif ash'], ['Overfit', 'l ghost ash'], ['does it scale to prod?', 'serif ash'], ['more data', 'm ash'],
       ],
       front: [['Noise', 'xxl ghost']],
     },
@@ -211,7 +211,7 @@
     ['Then the light gets louder.', 0.34, 0.47, 0.06],
     ['And you land in the noise.', 0.485, 0.6, 0],
     ['The noise clears. Something is still glowing.', 0.62, 0.74, 0],
-    ['Design is whatever is left standing.', 0.765, 0.88, 0],
+    ['The signal is whatever is left standing.', 0.765, 0.88, 0],
   ];
   const CTAS = [
     ['See the work', 'work', 'fall', -0.3], ['Start a project', 'contact', 'fall', 0.32],
