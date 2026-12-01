@@ -2,8 +2,6 @@
 
 A single-page portfolio told as one fall. Scrolling drives everything: two film frame-sequences play under your scroll, type flies past in 3D, and the story ends at a door you walk through to get in touch.
 
-Built on the [freefall-portfolio](https://github.com/gireeshkumarreddy/freefall-portfolio-code) template by Gireesh Kumar Reddy, rebranded for Kartik Pareek — AI/ML Engineer & Creative Developer.
-
 ## Sections (in scroll order)
 
 1. **Loader** — gold progress line while the first frames load
@@ -30,4 +28,3 @@ Then open http://localhost:8000. Fonts (Google Fonts) and smooth scrolling (Leni
 - Vanilla HTML/CSS/JS — no build step
 - Canvas frame-sequencing (`assets/fall/`, `assets/portal/` — WebP sequences)
 - Lenis smooth scroll, custom cursor, film-grain overlay, WebAudio sound design
-- `showcase/` — scripts used to record the original showcase video
