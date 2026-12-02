@@ -40,7 +40,7 @@
 
   // ---------- frame sequences ----------
   const FALL_N = 465;   // 15.5 s at 30 fps
-  const PORTAL_N = 239; // 10 s at 24 fps
+  const PORTAL_N = 240; // 10 s at 24 fps
 
   class Seq {
     constructor(dir, count) {
