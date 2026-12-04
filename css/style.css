@@ -509,6 +509,7 @@ html.has-cursor .cursor { display: block; }
 .cred-list { list-style: none; border-top: 1px solid rgba(239,231,218,.16); }
 .cred-item { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; padding: 18px 0; border-bottom: 1px solid rgba(239,231,218,.16); align-items: start; }
 .cred-name { font-size: clamp(16px, 1.35vw, 21px); font-weight: 700; font-variation-settings: "wdth" 95; letter-spacing: -.01em; line-height: 1.25; }
+.cred-name:hover { color: var(--molten); }
 .cred-meta { grid-column: 1 / -1; font-size: 11px; font-weight: 600; font-variation-settings: "wdth" 88; letter-spacing: .05em; text-transform: uppercase; color: var(--ash); display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .cred-meta span + span::before { content: "·"; margin-right: 18px; color: rgba(239,231,218,.3); }
 .cred-link { font-size: 11px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; font-variation-settings: "wdth" 88; color: var(--molten); padding-top: 4px; }
