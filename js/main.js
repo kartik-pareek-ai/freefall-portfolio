@@ -399,7 +399,7 @@
   // ---------- measure ----------
   function measure() {
     S.W = innerWidth; S.H = innerHeight;
-    for (const id of ['story', 'work', 'about', 'services', 'portal', 'contact']) {
+    for (const id of ['story', 'work', 'research', 'allwork', 'about', 'credentials', 'services', 'portal', 'contact']) {
       const el = document.getElementById(id);
       const r = el.getBoundingClientRect();
       layout[id] = { top: r.top + scrollY, h: r.height };
@@ -648,7 +648,7 @@
   }
 
   // ---------- HUD ----------
-  const CHAPTERS = ['The leap', 'Impact', 'The noise', 'Rise', 'Index', 'Selected work', 'About', 'Services', 'The portal', 'Contact'];
+  const CHAPTERS = ['The leap', 'Impact', 'The noise', 'Rise', 'Index', 'Selected work', 'Research', 'All projects', 'About', 'Credentials', 'Services', 'The portal', 'Contact'];
   const hudState = { ch: -1, read: '', bar: -1 };
   const fmtAlt = (v) => Math.round(v).toLocaleString('en-US').replace(/,/g, ' ');
   function updateHud() {
@@ -657,11 +657,14 @@
     const p = clamp((S.y - L.top) / (L.h - S.H));
     let ch;
     if (mid < L.top + L.h) ch = p < 0.44 ? 0 : p < 0.5 ? 1 : p < 0.66 ? 2 : p < 0.86 ? 3 : 4;
-    else if (mid < layout.about.top) ch = 5;
-    else if (mid < layout.services.top) ch = 6;
-    else if (mid < layout.portal.top) ch = 7;
-    else if (mid < layout.contact.top) ch = 8;
-    else ch = 9;
+    else if (mid < layout.research.top) ch = 5;
+    else if (mid < layout.allwork.top) ch = 6;
+    else if (mid < layout.about.top) ch = 7;
+    else if (mid < layout.credentials.top) ch = 8;
+    else if (mid < layout.services.top) ch = 9;
+    else if (mid < layout.portal.top) ch = 10;
+    else if (mid < layout.contact.top) ch = 11;
+    else ch = 12;
 
     if (ch !== hudState.ch) {
       hudState.ch = ch;

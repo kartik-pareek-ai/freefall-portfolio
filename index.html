@@ -3,9 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kartik Pareek — Freefall</title>
-<meta name="description" content="Kartik Pareek, AI/ML engineer and creative developer. A portfolio told in one fall.">
+<title>Kartik Pareek — ML Safety Researcher &amp; Creative Developer</title>
+<meta name="description" content="Kartik Pareek — B.Tech CSE (AI/ML) at Poornima University, Jaipur. ML safety and mechanistic interpretability researcher, author of the FragileRefusal preprint. Projects in Rust, Three.js, Python and LLM systems.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kartik Pareek — ML Safety Researcher &amp; Creative Developer">
+<meta property="og:description" content="B.Tech CSE (AI/ML), Poornima University. Author of FragileRefusal — a mechanistic audit of refusal in code-mixed Hinglish. Projects in Rust, Three.js, Python and LLM systems.">
+<meta property="og:url" content="https://kartik-pareek-ai.github.io/freefall-portfolio/">
 <meta name="theme-color" content="#000000">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kartik Pareek",
+  "url": "https://kartik-pareek-ai.github.io/freefall-portfolio/",
+  "jobTitle": "B.Tech CSE (AI/ML) student — ML safety and mechanistic interpretability researcher",
+  "worksFor": { "@type": "CollegeOrUniversity", "name": "Poornima University" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Jaipur", "addressRegion": "Rajasthan", "addressCountry": "IN" },
+  "sameAs": [
+    "https://github.com/kartik-pareek-ai",
+    "https://www.linkedin.com/in/kartikpareekai",
+    "https://x.com/kartikpareek108",
+    "https://instagram.com/kartikk_parik",
+    "https://orcid.org/0009-0001-8373-8179",
+    "https://doi.org/10.6084/m9.figshare.35216017"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -27,7 +50,7 @@
 <!-- ============ CHROME ============ -->
 <header class="nav">
   <button class="nav-menu" id="menuBtn" aria-expanded="false" aria-controls="menu" data-cursor="Open">Menu</button>
-  <a class="nav-mark" href="#top" data-jump="top">Kartik Pareek® <em>AI/ML engineer &amp; creative dev</em></a>
+  <a class="nav-mark" href="#top" data-jump="top">Kartik Pareek® <em>ML safety researcher &amp; creative dev</em></a>
   <div class="nav-right">
     <button class="nav-sound" id="soundBtn" aria-pressed="false" data-cursor="Listen">
       <i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Sound off</span>
@@ -42,7 +65,10 @@
     <li><a href="#top" data-jump="story:.53" data-img="assets/fall/250.webp"><span>The noise</span></a></li>
     <li><a href="#top" data-jump="story:.77" data-img="assets/fall/440.webp"><span>Rise</span></a></li>
     <li><a href="#work" data-jump="work" data-img="assets/fall/288.webp"><span>Selected work</span></a></li>
+    <li><a href="#research" data-jump="research" data-img="assets/fall/360.webp"><span>Research</span></a></li>
+    <li><a href="#allwork" data-jump="allwork" data-img="assets/portal/036.webp"><span>All projects</span></a></li>
     <li><a href="#about" data-jump="about" data-img="assets/fall/205.webp"><span>About</span></a></li>
+    <li><a href="#credentials" data-jump="credentials" data-img="assets/portal/150.webp"><span>Credentials</span></a></li>
     <li><a href="#services" data-jump="services" data-img="assets/portal/150.webp"><span>Services</span></a></li>
     <li><a href="#portal" data-jump="portal" data-img="assets/portal/072.webp"><span>The portal</span></a></li>
     <li><a href="#contact" data-jump="contact" data-img="assets/portal/228.webp"><span>Contact</span></a></li>
@@ -81,9 +107,9 @@
           <button class="tile" data-go="3" data-cursor="View" data-x="-.33" data-y=".18" data-s=".12" data-ar="1" data-z="40" data-d=".18"><img src="assets/portal/228.webp" alt="" style="object-position:50% 30%"><span class="tile-cap">Aura-AI — mentor</span></button>
           <button class="tile" data-go="1" data-cursor="View" data-x=".31" data-y=".19" data-s=".19" data-ar="1" data-z="-20" data-d=".12"><img src="assets/fall/288.webp" alt=""><span class="tile-cap">Drashyam — Rust TUI</span></button>
           <button class="tile tile--gen gen-sun" data-go="about" data-cursor="View" data-x="-.07" data-y="-.43" data-s=".11" data-ar="1.3" data-z="-260" data-d=".26"><span class="tile-cap">About — the human</span></button>
-          <button class="tile" data-go="2" data-cursor="View" data-x=".06" data-y=".43" data-s=".13" data-ar="1" data-z="-200" data-d=".3"><img src="assets/fall/360.webp" alt="" style="object-position:50% 45%"><span class="tile-cap">Hinglish-LLM-Bench</span></button>
+          <button class="tile" data-go="research" data-cursor="View" data-x=".06" data-y=".43" data-s=".13" data-ar="1" data-z="-200" data-d=".3"><img src="assets/fall/360.webp" alt="" style="object-position:50% 45%"><span class="tile-cap">FragileRefusal — research</span></button>
           <button class="tile is-mono" data-go="2" data-cursor="View" data-x="-.46" data-y="-.02" data-s=".15" data-ar=".75" data-z="-320" data-d=".22"><img src="assets/fall/250.webp" alt=""><span class="tile-cap">Hinglish-LLM-Bench, evals</span></button>
-          <button class="tile" data-go="3" data-cursor="View" data-x=".47" data-y="-.03" data-s=".13" data-ar=".7" data-z="-280" data-d=".34"><img src="assets/portal/036.webp" alt=""><span class="tile-cap">Aura-AI — roadmap</span></button>
+          <button class="tile" data-go="3" data-cursor="View" data-x=".47" data-y="-.03" data-s=".13" data-ar=".7" data-z="-280" data-d=".34"><img src="assets/portal/036.webp" alt=""><span class="tile-cap">Aura-AI — mentor</span></button>
           <button class="tile tile--gen gen-type" data-go="services" data-cursor="View" data-x="-.20" data-y=".41" data-s=".10" data-ar=".8" data-z="-160" data-d=".38"><b>AI</b><span class="tile-cap">Services</span></button>
           <button class="tile is-iris" data-go="3" data-cursor="View" data-x=".19" data-y="-.42" data-s=".10" data-ar="1" data-z="-220" data-d=".42"><img src="assets/portal/150.webp" alt=""><span class="tile-cap">Aura-AI — resume</span></button>
         </div>
@@ -95,7 +121,7 @@
         <div class="shock" aria-hidden="true"></div>
 
         <div class="hero" id="hero">
-          <p class="hero-intro">AI/ML engineer and creative developer.<br>This portfolio starts with a fall.</p>
+          <p class="hero-intro">ML safety researcher and creative developer.<br>This portfolio starts with a fall.</p>
           <h1 class="hero-name" aria-label="Kartik Pareek"><span class="hn">K</span><span class="hn">A</span><span class="hn">R</span><span class="hn">T</span><span class="hn">I</span><span class="hn">K</span><span class="hn sp"> </span><span class="hn">P</span><span class="hn">A</span><span class="hn">R</span><span class="hn">E</span><span class="hn">E</span><span class="hn">K</span></h1>
           <div class="hero-foot">
             <button class="hero-cue" data-jump="story:.2" data-cursor="Fall"><span>Scroll to let go</span><i></i></button>
@@ -178,12 +204,40 @@
     </div>
   </section>
 
+  <!-- ============ RESEARCH ============ -->
+  <section class="research" id="research" aria-label="Research">
+    <p class="sec-kicker">Research / Publications</p>
+    <h2 class="research-title">FragileRefusal</h2>
+    <p class="research-sub">Auditing Tokenization and Refusal Mechanisms in Code-Mixed Hinglish</p>
+    <div class="research-body">
+      <p>A controlled mechanistic audit of refusal behaviour in code-mixed Romanized Hinglish across Qwen2.5-3B and Gemma-2-2B — measuring where safety behaviour survives messy, real-world language and where it quietly breaks.</p>
+      <dl class="research-facts">
+        <div><dt>Type</dt><dd>Preprint, open access (CC BY 4.0)</dd></div>
+        <div><dt>Venue</dt><dd>figshare · Dec 2026</dd></div>
+        <div><dt>DOI</dt><dd>10.6084/m9.figshare.35216017</dd></div>
+        <div><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0001-8373-8179" target="_blank" rel="noopener">0009-0001-8373-8179</a></dd></div>
+      </dl>
+    </div>
+    <div class="research-links">
+      <a class="btn btn--solid magnet" href="https://doi.org/10.6084/m9.figshare.35216017" target="_blank" rel="noopener" data-cursor="Read">Read the preprint</a>
+      <a class="btn magnet" href="https://github.com/kartik-pareek-ai/FragileRefusal" target="_blank" rel="noopener" data-cursor="Code">Code &amp; data</a>
+    </div>
+  </section>
+
+  <!-- ============ ALL PROJECTS ============ -->
+  <section class="allwork" id="allwork" aria-label="All projects">
+    <p class="sec-kicker">All projects</p>
+    <p class="allwork-note">Every public repo, synced live from GitHub — new work shows up here automatically.</p>
+    <ul class="repo-grid" id="repoGrid"></ul>
+    <noscript><p class="allwork-note">Enable JavaScript to load the live project grid — or browse <a href="https://github.com/kartik-pareek-ai?tab=repositories" target="_blank" rel="noopener">all repos on GitHub</a>.</p></noscript>
+  </section>
+
   <!-- ============ ABOUT ============ -->
   <section class="about" id="about" aria-label="About">
     <p class="manifesto" id="manifesto">I build at the intersection of intelligence and interaction — models that reason, worlds that respond, and tools that get out of your way.</p>
     <div class="about-cols">
-      <p>Second-year B.Tech CSE (AI/ML) student. I like projects where machine learning meets motion design — things you can see, touch and think with.</p>
-      <p>Based in India. Building in public on GitHub. Open to internships, freelance work and collaborations.</p>
+      <p>Second-year B.Tech CSE (AI/ML) student at Poornima University, Jaipur. My research sits at the intersection of LLM safety and mechanistic interpretability — I like projects where machine learning meets motion design, things you can see, touch and think with.</p>
+      <p>Based in India. Building in public on GitHub. Open to internships, research collaborations and interesting problems.</p>
     </div>
   </section>
 
@@ -191,6 +245,50 @@
     <div class="marquee-row" data-dir="-1"><div class="marquee-track"><span>React</span><span class="o">Three.js</span><span>Python</span><span class="o">Rust</span><span>CesiumJS</span><span class="o">TensorFlow</span><span>PyTorch</span><span class="o">WebGL</span></div></div>
     <div class="marquee-row" data-dir="1"><div class="marquee-track"><span class="o">LangChain</span><span>GSAP</span><span class="o">FastAPI</span><span>MediaPipe</span><span class="o">Docker</span><span>RAG</span><span class="o">LLMs</span><span>OpenCV</span></div></div>
   </div>
+
+  <!-- ============ CREDENTIALS ============ -->
+  <section class="credentials" id="credentials" aria-label="Education and credentials">
+    <p class="sec-kicker">Education &amp; credentials</p>
+    <div class="cred-grid">
+      <div class="cred-group">
+        <h3>Education</h3>
+        <ul class="cred-list">
+          <li class="cred-item">
+            <span class="cred-name">Poornima University</span>
+            <span class="cred-meta"><span>B.Tech, Computer Science &amp; Engineering (AI/ML)</span><span>Jaipur, India</span><span>2025 — 2029 (expected)</span></span>
+          </li>
+          <li class="cred-item">
+            <span class="cred-name">Navjeevan Science School</span>
+            <span class="cred-meta"><span>Higher secondary (11th–12th)</span><span>Sikar, Rajasthan</span><span>Passed 2025</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="cred-group">
+        <h3>Certificates</h3>
+        <ul class="cred-list">
+          <li class="cred-item">
+            <span class="cred-name">CS50x — Introduction to Computer Science</span>
+            <span class="cred-meta"><span>Harvard University</span><span>Nov 2026</span></span>
+            <a class="cred-link" href="https://cs50.harvard.edu/certificates/e899a25b-c8a6-43a8-b181-1b23fbcb2f36" target="_blank" rel="noopener" data-cursor="Verify">Verify</a>
+          </li>
+          <li class="cred-item">
+            <span class="cred-name">Programming for SAS Viya</span>
+            <span class="cred-meta"><span>SAS</span><span>Aug 2026</span></span>
+            <a class="cred-link" href="https://www.credly.com/badges/fef66065-7c1d-4cf7-a8e4-d23148c14fa3" target="_blank" rel="noopener" data-cursor="Badge">Badge</a>
+          </li>
+          <li class="cred-item">
+            <span class="cred-name">WorldQuant Challenge — Gold Level</span>
+            <span class="cred-meta"><span>WorldQuant</span><span>Aug 2026</span></span>
+          </li>
+          <li class="cred-item">
+            <span class="cred-name">Google Cloud Career Launchpad — Generative AI Leader</span>
+            <span class="cred-meta"><span>Google Cloud Skills Boost</span><span>Oct 2025</span></span>
+          </li>
+        </ul>
+        <p class="cred-note">Also completed job simulations with AWS, Deloitte and Tata — plus a Smart India Hackathon 2025 college-level selection.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ SERVICES ============ -->
   <section class="services" id="services" aria-label="Services">
@@ -231,9 +329,10 @@
     <div class="contact-grid">
       <ul class="contact-social">
         <li><a href="https://github.com/kartik-pareek-ai" target="_blank" rel="noopener" data-cursor="Open">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/kartikkparik" target="_blank" rel="noopener" data-cursor="Open">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/kartikpareekai" target="_blank" rel="noopener" data-cursor="Open">LinkedIn</a></li>
         <li><a href="https://x.com/kartikpareek108" target="_blank" rel="noopener" data-cursor="Open">X</a></li>
         <li><a href="https://instagram.com/kartikk_parik" target="_blank" rel="noopener" data-cursor="Open">Instagram</a></li>
+        <li><a href="https://orcid.org/0009-0001-8373-8179" target="_blank" rel="noopener" data-cursor="Open">ORCID</a></li>
       </ul>
       <p class="contact-time">India, <span id="clock">--:--</span><br>Replies within a day</p>
       <button class="contact-again magnet" data-jump="top" data-cursor="Again">Fall again <span aria-hidden="true">↑</span></button>
@@ -244,5 +343,56 @@
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="js/main.js"></script>
+<script>
+// Auto-show every public GitHub repo: fetches the profile's repos and
+// renders cards for anything not forked or the profile-README repo.
+(function () {
+  var USER = "kartik-pareek-ai";
+  var SKIP = { "kartik-pareek-ai": true };
+  var LANG_COLORS = {
+    JavaScript: "#f1e05a", TypeScript: "#3178c6", Python: "#3572A5",
+    Rust: "#dea584", HTML: "#e34c26", CSS: "#563d7c", Java: "#b07219",
+    Go: "#00ADD8", C: "#555555", Cpp: "#f34b7d", Shell: "#89e051",
+    Dockerfile: "#384d54", Jupyter: "#DA5B0B"
+  };
+  function esc(s) {
+    var d = document.createElement("div");
+    d.textContent = s == null ? "" : String(s);
+    return d.innerHTML;
+  }
+  function fmtDate(iso) {
+    var d = new Date(iso);
+    return isNaN(d) ? "" : d.toLocaleDateString("en-GB", { month: "short", year: "numeric" });
+  }
+  fetch("https://api.github.com/users/" + USER + "/repos?per_page=100&sort=updated")
+    .then(function (r) { return r.json(); })
+    .then(function (repos) {
+      if (!Array.isArray(repos)) return;
+      var grid = document.getElementById("repoGrid");
+      if (!grid) return;
+      repos
+        .filter(function (r) { return !r.fork && !SKIP[r.name.toLowerCase()]; })
+        .sort(function (a, b) { return new Date(b.pushed_at) - new Date(a.pushed_at); })
+        .forEach(function (repo) {
+          var lang = repo.language || "";
+          var color = LANG_COLORS[lang] || "#8a847b";
+          var li = document.createElement("li");
+          li.className = "repo-card";
+          li.innerHTML =
+            '<span class="repo-name">' + esc(repo.name) + "</span>" +
+            '<p class="repo-desc">' + esc(repo.description || "Open source project") + "</p>" +
+            '<div class="repo-meta">' +
+              (lang ? '<span class="repo-lang"><i style="background:' + color + '"></i>' + esc(lang) + "</span>" : "") +
+              '<span>★ ' + esc(repo.stargazers_count) + "</span>" +
+              '<span>' + esc(fmtDate(repo.pushed_at)) + "</span>" +
+            "</div>" +
+            '<a class="repo-visit" href="' + esc(repo.homepage || repo.html_url) + '" target="_blank" rel="noopener" data-cursor="Open">' +
+              (repo.homepage ? "Visit site" : "View repo") + "</a>";
+          grid.appendChild(li);
+        });
+    })
+    .catch(function () { /* offline or rate-limited: note stays, static content remains */ });
+})();
+</script>
 </body>
 </html>
