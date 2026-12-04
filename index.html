@@ -364,12 +364,19 @@
     var d = new Date(iso);
     return isNaN(d) ? "" : d.toLocaleDateString("en-GB", { month: "short", year: "numeric" });
   }
+  var grid = document.getElementById("repoGrid");
+  if (!grid) return;
+  var fallback = function () {
+    grid.innerHTML =
+      '<li class="repo-card"><span class="repo-name">Repos didn’t load</span>' +
+      '<p class="repo-desc">The live grid needs a connection to the GitHub API.</p>' +
+      '<a class="repo-visit" href="https://github.com/' + USER + '?tab=repositories" target="_blank" rel="noopener" data-cursor="Open">Browse on GitHub</a></li>';
+    if (window.freefall && window.freefall.measure) window.freefall.measure();
+  };
   fetch("https://api.github.com/users/" + USER + "/repos?per_page=100&sort=updated")
     .then(function (r) { return r.json(); })
     .then(function (repos) {
-      if (!Array.isArray(repos)) return;
-      var grid = document.getElementById("repoGrid");
-      if (!grid) return;
+      if (!Array.isArray(repos)) { fallback(); return; }
       repos
         .filter(function (r) { return !r.fork && !SKIP[r.name.toLowerCase()]; })
         .sort(function (a, b) { return new Date(b.pushed_at) - new Date(a.pushed_at); })
@@ -390,8 +397,9 @@
               (repo.homepage ? "Visit site" : "View repo") + "</a>";
           grid.appendChild(li);
         });
+      if (window.freefall && window.freefall.measure) window.freefall.measure();
     })
-    .catch(function () { /* offline or rate-limited: note stays, static content remains */ });
+    .catch(fallback);
 })();
 </script>
 </body>

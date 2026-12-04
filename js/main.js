@@ -842,7 +842,7 @@
     : null;
   if (lenis) lenis.stop();
   // handy from the console: freefall.jump('work'), freefall.step() renders one frame
-  window.freefall = { lenis, jump: (key) => jump(key), step: () => step(performance.now()) };
+  window.freefall = { lenis, jump: (key) => jump(key), step: () => step(performance.now()), measure };
 
   // ---------- navigation ----------
   const menu = $('#menu');
