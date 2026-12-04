@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kartik-pareek-ai.github.io/freefall-portfolio/sitemap.xml
