@@ -398,7 +398,11 @@
 
   // ---------- measure ----------
   function measure() {
-    S.W = innerWidth; S.H = innerHeight;
+    // visualViewport tracks the real visible area; innerWidth/innerHeight can
+    // report an inflated layout viewport when horizontal overflow exists
+    const vv = window.visualViewport;
+    S.W = vv ? vv.width : innerWidth;
+    S.H = vv ? vv.height : innerHeight;
     for (const id of ['story', 'work', 'research', 'allwork', 'about', 'credentials', 'services', 'portal', 'contact']) {
       const el = document.getElementById(id);
       const r = el.getBoundingClientRect();
@@ -942,6 +946,7 @@
   buildWorld();
   measure();
   addEventListener('resize', () => { clearTimeout(measure.t); measure.t = setTimeout(measure, 120); });
+  if (window.visualViewport) visualViewport.addEventListener('resize', () => { clearTimeout(measure.t); measure.t = setTimeout(measure, 120); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   addEventListener('load', measure);
 

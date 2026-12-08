@@ -27,6 +27,7 @@ body {
   font-variation-settings: "wdth" 100;
   overflow-x: hidden;
   overflow-x: clip;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -558,6 +559,7 @@ html.has-cursor .cursor { display: block; }
   .cred-item { grid-template-columns: 1fr; }
   .svc a { grid-template-columns: 1fr; gap: 10px; }
   .svc-preview { display: none; }
+  .research-title { font-size: clamp(28px, 8.5vw, 56px); }
   .contact-grid { grid-template-columns: 1fr; }
   .contact-again { justify-self: start; }
   .hero-foot { bottom: 56px; }
