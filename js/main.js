@@ -26,12 +26,13 @@
   const f2 = (v) => v.toFixed(2);
 
   const html = document.documentElement;
+  const stage = $('.stage');
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const S = {
-    W: innerWidth, H: innerHeight, y: 0, vel: 0,
-    mx: 0, my: 0, smx: 0, smy: 0, cx: innerWidth / 2, cy: innerHeight / 2,
+    W: stage.clientWidth, H: stage.clientHeight, y: 0, vel: 0,
+    mx: 0, my: 0, smx: 0, smy: 0, cx: stage.clientWidth / 2, cy: stage.clientHeight / 2,
     t: 0, entered: false, lastP: 0,
   };
 
@@ -398,7 +399,10 @@
 
   // ---------- measure ----------
   function measure() {
-    S.W = innerWidth; S.H = innerHeight;
+    // Use the stage's layout box: it follows 100dvh without shrinking on pinch zoom
+    // or picking up the viewport inflation caused by horizontal overflow.
+    S.W = stage.clientWidth;
+    S.H = stage.clientHeight;
     for (const id of ['story', 'work', 'research', 'allwork', 'about', 'credentials', 'services', 'portal', 'contact']) {
       const el = document.getElementById(id);
       const r = el.getBoundingClientRect();
@@ -941,7 +945,9 @@
   // ---------- main loop ----------
   buildWorld();
   measure();
-  addEventListener('resize', () => { clearTimeout(measure.t); measure.t = setTimeout(measure, 120); });
+  const scheduleMeasure = () => { clearTimeout(measure.t); measure.t = setTimeout(measure, 120); };
+  addEventListener('resize', scheduleMeasure);
+  new ResizeObserver(scheduleMeasure).observe(stage);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   addEventListener('load', measure);
 
