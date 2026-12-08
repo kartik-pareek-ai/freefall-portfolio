@@ -553,7 +553,7 @@ html.has-cursor .cursor { display: block; }
   .screen-bar span:first-child { display: none; }
   .about-cols { grid-template-columns: 1fr; gap: 20px; }
   .research-body { grid-template-columns: 1fr; }
-  .repo-grid { grid-template-columns: 1fr; }
+  .repo-grid { grid-template-columns: minmax(0, 1fr); }
   .repo-card { min-height: 0; }
   .cred-grid { grid-template-columns: 1fr; }
   .cred-item { grid-template-columns: 1fr; }
